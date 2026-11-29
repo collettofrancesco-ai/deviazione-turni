@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:16:03+01:00",
+  "updated_at": "2026-11-29T21:15:52+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -496,6 +496,14 @@
       "campo": "DOM_POMERIGGIO",
       "status": "mancata_finestra",
       "messaggio": "Finestra di invio superata; nessun comando inviato."
+    },
+    "2026-11-30|dom_notte": {
+      "data": "2026-11-30",
+      "fascia": "dom_notte",
+      "operatore": "Francesco",
+      "campo": "DOM_NOTTE",
+      "status": "verificata",
+      "inviato_il": "2026-11-29T21:15:51+01:00"
     }
   }
 }
