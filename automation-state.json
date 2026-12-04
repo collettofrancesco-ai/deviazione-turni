@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:15:52+01:00",
+  "updated_at": "2026-12-04T12:15:56+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -608,6 +608,14 @@
       "campo": "MATTINA",
       "status": "verificata",
       "inviato_il": "2026-12-04T06:15:50+01:00"
+    },
+    "2026-12-04|pomeriggio": {
+      "data": "2026-12-04",
+      "fascia": "pomeriggio",
+      "operatore": "Vincenzo",
+      "campo": "POMERIGGIO",
+      "status": "verificata",
+      "inviato_il": "2026-12-04T12:15:54+01:00"
     }
   }
 }
