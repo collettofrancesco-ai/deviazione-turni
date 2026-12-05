@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:15:49+01:00",
+  "updated_at": "2026-12-05T17:16:00+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -640,6 +640,14 @@
       "campo": "WE_POMERIGGIO",
       "status": "verificata",
       "inviato_il": "2026-12-05T11:15:47+01:00"
+    },
+    "2026-12-05|we_notte": {
+      "data": "2026-12-05",
+      "fascia": "we_notte",
+      "operatore": "Roberta",
+      "campo": "WE_NOTTE",
+      "status": "verificata",
+      "inviato_il": "2026-12-05T17:15:58+01:00"
     }
   }
 }
