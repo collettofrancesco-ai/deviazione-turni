@@ -882,7 +882,7 @@ mostraEsitoAutomazione();
         slot.className = "tm-slot";
         const etich = document.createElement("div");
         etich.className = "tm-orario";
-        etich.textContent = ETICHETTA[r.fascia] + " · " + ORARIO[r.fascia] + (r.lunedi ? " (lunedì)" : "");
+        etich.textContent = ETICHETTA[r.fascia] + " · " + ORARIO[r.fascia] + (r.lunedi ? " (" + dataDi(r.data).toLocaleDateString("it-IT", {weekday:"long"}) + ")" : "");
         slot.appendChild(etich);
 
         const inModifica = aperto && aperto.data === r.data && aperto.fascia === r.fascia;
