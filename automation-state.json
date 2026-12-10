@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:15:43+01:00",
+  "updated_at": "2026-12-10T06:15:48+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -744,6 +744,14 @@
       "campo": "NOTTE",
       "status": "verificata",
       "inviato_il": "2026-12-09T19:15:41+01:00"
+    },
+    "2026-12-10|mattina": {
+      "data": "2026-12-10",
+      "fascia": "mattina",
+      "operatore": "Alessandro",
+      "campo": "MATTINA",
+      "status": "verificata",
+      "inviato_il": "2026-12-10T06:15:46+01:00"
     }
   }
 }
