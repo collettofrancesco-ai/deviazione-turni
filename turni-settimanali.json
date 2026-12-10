@@ -629,6 +629,11 @@
     },
     {
       "data": "2026-12-21",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2026-12-21",
       "fascia": "dom_notte",
       "operatore": "Ambra"
     }
