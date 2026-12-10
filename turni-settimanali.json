@@ -683,6 +683,16 @@
       "operatore": "Ignazio"
     },
     {
+      "data": "2026-12-24",
+      "fascia": "mattina",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2026-12-24",
+      "fascia": "notte",
+      "operatore": "Alessandro"
+    },
+    {
       "data": "2026-12-21",
       "fascia": "dom_notte",
       "operatore": "Ambra"
