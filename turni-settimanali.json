@@ -693,6 +693,36 @@
       "operatore": "Alessandro"
     },
     {
+      "data": "2026-12-25",
+      "fascia": "pomeriggio",
+      "operatore": "Roberto"
+    },
+    {
+      "data": "2026-12-26",
+      "fascia": "weekend",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2026-12-26",
+      "fascia": "we_pom",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2026-12-27",
+      "fascia": "dom_mattina",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2026-12-27",
+      "fascia": "dom_pom",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2026-12-28",
+      "fascia": "dom_notte",
+      "operatore": "Ignazio"
+    },
+    {
       "data": "2026-12-21",
       "fascia": "dom_notte",
       "operatore": "Ambra"
