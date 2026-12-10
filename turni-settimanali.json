@@ -804,6 +804,11 @@
     },
     {
       "data": "2027-01-02",
+      "fascia": "we_pom",
+      "operatore": "Marco"
+    },
+    {
+      "data": "2027-01-02",
       "fascia": "weekend",
       "operatore": "Ignazio"
     },
