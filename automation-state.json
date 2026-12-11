@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:15:50+01:00",
+  "updated_at": "2026-12-11T12:15:54+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -776,6 +776,15 @@
       "campo": "MATTINA",
       "status": "verificata",
       "inviato_il": "2026-12-11T06:15:48+01:00"
+    },
+    "2026-12-11|pomeriggio": {
+      "data": "2026-12-11",
+      "fascia": "pomeriggio",
+      "operatore": "Roberta",
+      "campo": "POMERIGGIO",
+      "status": "in_attesa_verifica",
+      "messaggio": "Comando inviato; lettura MacroDroid non ancora coincidente.",
+      "inviato_il": "2026-12-11T12:15:51+01:00"
     }
   }
 }
