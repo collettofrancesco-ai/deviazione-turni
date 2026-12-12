@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:15:39+01:00",
+  "updated_at": "2026-12-12T11:15:49+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -800,6 +800,14 @@
       "campo": "WE_MATTINA",
       "status": "verificata",
       "inviato_il": "2026-12-12T05:15:37+01:00"
+    },
+    "2026-12-12|we_pom": {
+      "data": "2026-12-12",
+      "fascia": "we_pom",
+      "operatore": "Vincenzo",
+      "campo": "WE_POMERIGGIO",
+      "status": "verificata",
+      "inviato_il": "2026-12-12T11:15:45+01:00"
     }
   }
 }
