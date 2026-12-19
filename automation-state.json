@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:16:03+01:00",
+  "updated_at": "2026-12-19T11:15:47+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -968,6 +968,14 @@
       "campo": "WE_MATTINA",
       "status": "verificata",
       "inviato_il": "2026-12-19T05:16:02+01:00"
+    },
+    "2026-12-19|we_pom": {
+      "data": "2026-12-19",
+      "fascia": "we_pom",
+      "operatore": "Nestore",
+      "campo": "WE_POMERIGGIO",
+      "status": "verificata",
+      "inviato_il": "2026-12-19T11:15:45+01:00"
     }
   }
 }
