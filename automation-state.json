@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:15:52+01:00",
+  "updated_at": "2026-12-19T05:16:03+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -960,6 +960,14 @@
       "campo": "NOTTE",
       "status": "verificata",
       "inviato_il": "2026-12-18T19:15:50+01:00"
+    },
+    "2026-12-19|weekend": {
+      "data": "2026-12-19",
+      "fascia": "weekend",
+      "operatore": "Ambra",
+      "campo": "WE_MATTINA",
+      "status": "verificata",
+      "inviato_il": "2026-12-19T05:16:02+01:00"
     }
   }
 }
