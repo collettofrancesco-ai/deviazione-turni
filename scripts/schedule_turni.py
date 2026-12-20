@@ -172,8 +172,7 @@ def main():
         status = previous.get("status")
         if previous and previous.get("operatore") != entry["operatore"]:
             if now >= start - LATE_WINDOW:
-                annotate("error", f"Turno {entry['data']} {entry['fascia']} modificato troppo tardi; nessun nuovo comando inviato.")
-                errors.append(event_id)
+                annotate("warning", f"Turno {entry['data']} {entry['fascia']} modificato troppo tardi; nessun nuovo comando inviato.")
                 continue
             state["events"].pop(event_id, None)
             previous = {}
