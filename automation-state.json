@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:15:43+01:00",
+  "updated_at": "2026-12-20T05:16:00+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -984,6 +984,14 @@
       "campo": "WE_NOTTE",
       "status": "verificata",
       "inviato_il": "2026-12-19T17:15:41+01:00"
+    },
+    "2026-12-20|dom_mattina": {
+      "data": "2026-12-20",
+      "fascia": "dom_mattina",
+      "operatore": "Aldo",
+      "campo": "DOM_MATTINA",
+      "status": "verificata",
+      "inviato_il": "2026-12-20T05:15:58+01:00"
     }
   }
 }
