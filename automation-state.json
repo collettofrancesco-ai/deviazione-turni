@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:16:04+01:00",
+  "updated_at": "2026-12-21T21:10:26+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1028,10 +1028,10 @@
     "2026-12-21|notte": {
       "data": "2026-12-21",
       "fascia": "notte",
-      "operatore": "Ignazio",
+      "operatore": "Roberta",
       "campo": "NOTTE",
       "status": "verificata",
-      "inviato_il": "2026-12-21T19:16:02+01:00"
+      "inviato_il": "2026-12-21T21:10:24+01:00"
     }
   }
 }
