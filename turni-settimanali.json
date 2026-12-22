@@ -826,6 +826,111 @@
       "data": "2027-01-04",
       "fascia": "dom_notte",
       "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-04",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-04",
+      "fascia": "notte",
+      "operatore": "Roberto"
+    },
+    {
+      "data": "2027-01-04",
+      "fascia": "pomeriggio",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-05",
+      "fascia": "mattina",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-05",
+      "fascia": "notte",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-05",
+      "fascia": "pomeriggio",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-06",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-06",
+      "fascia": "notte",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-06",
+      "fascia": "pomeriggio",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-07",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-07",
+      "fascia": "notte",
+      "operatore": "Ignazio"
+    },
+    {
+      "data": "2027-01-07",
+      "fascia": "pomeriggio",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-08",
+      "fascia": "mattina",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-08",
+      "fascia": "notte",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2027-01-08",
+      "fascia": "pomeriggio",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-09",
+      "fascia": "we_notte",
+      "operatore": "Roberto"
+    },
+    {
+      "data": "2027-01-09",
+      "fascia": "we_pom",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-09",
+      "fascia": "weekend",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-10",
+      "fascia": "dom_mattina",
+      "operatore": "Francesco"
+    },
+    {
+      "data": "2027-01-10",
+      "fascia": "dom_pom",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-11",
+      "fascia": "dom_notte",
+      "operatore": "Ignazio"
     }
   ],
   "festivi": [
