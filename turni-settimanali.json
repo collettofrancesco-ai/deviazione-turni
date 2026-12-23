@@ -694,13 +694,18 @@
     },
     {
       "data": "2026-12-25",
-      "fascia": "mattina",
+      "fascia": "dom_mattina",
       "operatore": "Roberta"
     },
     {
       "data": "2026-12-25",
-      "fascia": "pomeriggio",
+      "fascia": "dom_pom",
       "operatore": "Roberto"
+    },
+    {
+      "data": "2026-12-26",
+      "fascia": "dom_notte",
+      "operatore": "Aldo"
     },
     {
       "data": "2026-12-26",
@@ -935,6 +940,7 @@
   ],
   "festivi": [
     "2026-12-08",
+    "2026-12-25",
     "2027-01-01"
   ]
 }
