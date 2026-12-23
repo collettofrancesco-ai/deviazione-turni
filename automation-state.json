@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:15:48+01:00",
+  "updated_at": "2026-12-23T12:15:50+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1064,6 +1064,14 @@
       "campo": "MATTINA",
       "status": "verificata",
       "inviato_il": "2026-12-23T06:15:46+01:00"
+    },
+    "2026-12-23|pomeriggio": {
+      "data": "2026-12-23",
+      "fascia": "pomeriggio",
+      "operatore": "Ambra",
+      "campo": "POMERIGGIO",
+      "status": "verificata",
+      "inviato_il": "2026-12-23T12:15:48+01:00"
     }
   }
 }
