@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Weekday holidays: the phone still runs its weekday timetable (09/15/22).
+"""Holidays on Monday-Saturday: the phone still runs its ordinary timetable.
 
 So on those days this script (1) writes the holiday operators into the weekday
-variables and (2) switches the deviation itself at 08:00, 16:00 and 00:00.
+variables it reads and (2) switches the deviation itself at 08:00, 16:00 and 00:00.
 """
 import re
 import subprocess
@@ -24,15 +24,23 @@ def holiday_actions(plan, now):
     covers, slots = [], []
     for iso in plan.get("festivi", []):
         day = datetime.strptime(iso, "%Y-%m-%d").date()
-        if day.weekday() > 4:
+        if day.weekday() == 6:
             continue
         nxt = day + timedelta(days=1)
         midnight = datetime.combine(day, time(0, 0), tzinfo=zone)
         morning = ops.get((iso, "dom_mattina"))
         evening = ops.get((iso, "dom_pom"))
         night = ops.get((nxt.isoformat(), "dom_notte"))
-        if midnight <= now < midnight + timedelta(hours=22):
-            for key, name in (("mattina", morning), ("pomeriggio", morning), ("notte", evening)):
+        # Write the holiday operators into the variables the phone's own timetable
+        # will read: 09/15/22 on weekdays, 08/14/20 on Saturdays.
+        if day.weekday() == 5:
+            timetable = (("weekend", morning), ("we_pom", morning), ("we_notte", evening))
+            last_start = 20
+        else:
+            timetable = (("mattina", morning), ("pomeriggio", morning), ("notte", evening))
+            last_start = 22
+        if midnight <= now < midnight + timedelta(hours=last_start):
+            for key, name in timetable:
                 if name:
                     covers.append((f"copertura|{iso}|{key}", key, name, iso))
         for label, start, hours, name in (

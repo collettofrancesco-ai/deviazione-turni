@@ -704,28 +704,28 @@
     },
     {
       "data": "2026-12-26",
+      "fascia": "dom_mattina",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2026-12-26",
       "fascia": "dom_notte",
       "operatore": "Aldo"
     },
     {
       "data": "2026-12-26",
-      "fascia": "we_notte",
-      "operatore": "Aldo"
-    },
-    {
-      "data": "2026-12-26",
-      "fascia": "we_pom",
+      "fascia": "dom_pom",
       "operatore": "Vincenzo"
-    },
-    {
-      "data": "2026-12-26",
-      "fascia": "weekend",
-      "operatore": "Alessandro"
     },
     {
       "data": "2026-12-27",
       "fascia": "dom_mattina",
       "operatore": "Marilena"
+    },
+    {
+      "data": "2026-12-27",
+      "fascia": "dom_notte",
+      "operatore": "Ignazio"
     },
     {
       "data": "2026-12-27",
@@ -941,6 +941,7 @@
   "festivi": [
     "2026-12-08",
     "2026-12-25",
+    "2026-12-26",
     "2027-01-01"
   ]
 }
