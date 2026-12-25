@@ -1,0 +1,25 @@
+{
+  "events": {
+    "copertura|2026-12-25|mattina": {
+      "data": "2026-12-25",
+      "operatore": "Roberta",
+      "alle": "2026-12-25T13:28:08+01:00"
+    },
+    "copertura|2026-12-25|pomeriggio": {
+      "data": "2026-12-25",
+      "operatore": "Roberta",
+      "alle": "2026-12-25T13:28:08+01:00"
+    },
+    "copertura|2026-12-25|notte": {
+      "data": "2026-12-25",
+      "operatore": "Roberto",
+      "alle": "2026-12-25T13:28:08+01:00"
+    },
+    "cambio|2026-12-25|dom_mattina": {
+      "data": "2026-12-25",
+      "operatore": "Roberta",
+      "alle": "2026-12-25T13:28:11+01:00"
+    }
+  },
+  "updated_at": "2026-12-25T13:28:11+01:00"
+}
