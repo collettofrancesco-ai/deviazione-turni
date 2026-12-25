@@ -50,6 +50,7 @@ jobs:
         run: exit 1
 
   festivi:
+    name: festivi (l'attesa fino a un'ora è normale, non annullare)
     # Separate job and lock: it may wait up to an hour for 08:00, 16:00 or 00:00.
     concurrency:
       group: festivi-turni-gh-pages
@@ -65,7 +66,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Cambi automatici nei festivi infrasettimanali
+      - name: Attende l'orario del cambio festivo e devia
         id: festivi
         continue-on-error: true
         run: python scripts/festivi.py
