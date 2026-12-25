@@ -12,12 +12,11 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: scheduler-turni-gh-pages
-  cancel-in-progress: false
-
 jobs:
   aggiorna-turni:
+    concurrency:
+      group: scheduler-turni-gh-pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -44,7 +43,42 @@ jobs:
             exit 0
           fi
           git commit -m "Aggiorna stato automazione turni"
+          git pull --rebase origin gh-pages
           git push origin HEAD:gh-pages
       - name: Segnala l'esito non verificato
         if: steps.schedule.outcome == 'failure'
+        run: exit 1
+
+  festivi:
+    # Separate job and lock: it may wait up to an hour for 08:00, 16:00 or 00:00.
+    concurrency:
+      group: festivi-turni-gh-pages
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Checkout gh-pages
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cambi automatici nei festivi infrasettimanali
+        id: festivi
+        continue-on-error: true
+        run: python scripts/festivi.py
+      - name: Pubblica lo stato dei festivi
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f festivi-state.json ]; then git add festivi-state.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Aggiorna stato festivi"
+          git pull --rebase --autostash origin gh-pages
+          git push origin HEAD:gh-pages
+      - name: Segnala l'esito non riuscito
+        if: steps.festivi.outcome == 'failure'
         run: exit 1
