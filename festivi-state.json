@@ -29,7 +29,22 @@
       "data": "2026-12-25",
       "operatore": "Aldo",
       "alle": "2026-12-26T00:00:10+01:00"
+    },
+    "copertura|2026-12-26|weekend": {
+      "data": "2026-12-26",
+      "operatore": "Alessandro",
+      "alle": "2026-12-26T00:11:01+01:00"
+    },
+    "copertura|2026-12-26|we_pom": {
+      "data": "2026-12-26",
+      "operatore": "Alessandro",
+      "alle": "2026-12-26T00:11:01+01:00"
+    },
+    "copertura|2026-12-26|we_notte": {
+      "data": "2026-12-26",
+      "operatore": "Vincenzo",
+      "alle": "2026-12-26T00:11:01+01:00"
     }
   },
-  "updated_at": "2026-12-26T00:00:10+01:00"
+  "updated_at": "2026-12-26T00:11:02+01:00"
 }
