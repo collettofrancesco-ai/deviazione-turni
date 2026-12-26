@@ -44,7 +44,12 @@
       "data": "2026-12-26",
       "operatore": "Vincenzo",
       "alle": "2026-12-26T00:11:01+01:00"
+    },
+    "cambio|2026-12-26|dom_mattina": {
+      "data": "2026-12-26",
+      "operatore": "Alessandro",
+      "alle": "2026-12-26T08:00:10+01:00"
     }
   },
-  "updated_at": "2026-12-26T00:11:02+01:00"
+  "updated_at": "2026-12-26T08:00:10+01:00"
 }
