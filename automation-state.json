@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:07:48+01:00",
+  "updated_at": "2026-12-28T06:12:24+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1176,6 +1176,14 @@
       "campo": "DOM_NOTTE",
       "status": "verificata",
       "inviato_il": "2026-12-27T21:07:46+01:00"
+    },
+    "2026-12-28|mattina": {
+      "data": "2026-12-28",
+      "fascia": "mattina",
+      "operatore": "Ambra",
+      "campo": "MATTINA",
+      "status": "verificata",
+      "inviato_il": "2026-12-28T06:12:23+01:00"
     }
   }
 }
