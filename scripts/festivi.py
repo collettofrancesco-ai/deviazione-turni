@@ -50,6 +50,18 @@ def holiday_actions(plan, now):
         ):
             if name:
                 slots.append((f"cambio|{iso}|{label}", start, start + timedelta(hours=hours), name, iso))
+    # A shift with "inizio" starts earlier than the phone's own timetable:
+    # switch it here; the phone repeats the same operator at its usual time.
+    for entry in plan.get("turni", []):
+        early = entry.get("inizio")
+        rule = core.SHIFT_RULES.get(entry.get("fascia"))
+        if not early or not rule:
+            continue
+        day = datetime.strptime(entry["data"], "%Y-%m-%d").date()
+        start = datetime.combine(day, time.fromisoformat(early), tzinfo=zone)
+        usual = datetime.combine(day, rule[1], tzinfo=zone)
+        if start < usual:
+            slots.append((f"anticipo|{entry['data']}|{entry['fascia']}", start, usual, entry["operatore"].strip(), entry["data"]))
     return covers, slots
 
 def load(zone):

@@ -760,7 +760,8 @@
     {
       "data": "2026-12-29",
       "fascia": "notte",
-      "operatore": "Roberto"
+      "operatore": "Roberto",
+      "inizio": "21:00"
     },
     {
       "data": "2026-12-29",

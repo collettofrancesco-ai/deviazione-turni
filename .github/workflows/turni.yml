@@ -50,7 +50,7 @@ jobs:
         run: exit 1
 
   festivi:
-    name: festivi (l'attesa fino a un'ora è normale, non annullare)
+    name: festivi e anticipi (l'attesa fino a un'ora è normale, non annullare)
     # Separate job and lock: it may wait up to an hour for 08:00, 16:00 or 00:00.
     concurrency:
       group: festivi-turni-gh-pages
