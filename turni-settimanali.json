@@ -771,7 +771,13 @@
     {
       "data": "2026-12-30",
       "fascia": "mattina",
-      "operatore": "Nestore"
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2026-12-30",
+      "fascia": "notte",
+      "operatore": "Alessandro",
+      "inizio": "21:00"
     },
     {
       "data": "2026-12-30",
@@ -786,7 +792,8 @@
     {
       "data": "2026-12-31",
       "fascia": "notte",
-      "operatore": "Marilena"
+      "operatore": "Marilena",
+      "inizio": "21:00"
     },
     {
       "data": "2026-12-31",
@@ -805,23 +812,28 @@
     },
     {
       "data": "2027-01-02",
-      "fascia": "we_notte",
+      "fascia": "dom_mattina",
+      "operatore": "Ignazio"
+    },
+    {
+      "data": "2027-01-02",
+      "fascia": "dom_notte",
       "operatore": "Francesco"
     },
     {
       "data": "2027-01-02",
-      "fascia": "we_pom",
+      "fascia": "dom_pom",
       "operatore": "Marco"
-    },
-    {
-      "data": "2027-01-02",
-      "fascia": "weekend",
-      "operatore": "Ignazio"
     },
     {
       "data": "2027-01-03",
       "fascia": "dom_mattina",
       "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-03",
+      "fascia": "dom_notte",
+      "operatore": "Marilena"
     },
     {
       "data": "2027-01-03",
@@ -841,7 +853,8 @@
     {
       "data": "2027-01-04",
       "fascia": "notte",
-      "operatore": "Roberto"
+      "operatore": "Roberto",
+      "inizio": "21:00"
     },
     {
       "data": "2027-01-04",
@@ -856,7 +869,8 @@
     {
       "data": "2027-01-05",
       "fascia": "notte",
-      "operatore": "Ambra"
+      "operatore": "Ambra",
+      "inizio": "21:00"
     },
     {
       "data": "2027-01-05",
@@ -865,28 +879,29 @@
     },
     {
       "data": "2027-01-06",
-      "fascia": "mattina",
+      "fascia": "dom_mattina",
       "operatore": "Roberta"
     },
     {
       "data": "2027-01-06",
-      "fascia": "notte",
-      "operatore": "Alessandro"
-    },
-    {
-      "data": "2027-01-06",
-      "fascia": "pomeriggio",
+      "fascia": "dom_pom",
       "operatore": "Marilena"
     },
     {
       "data": "2027-01-07",
+      "fascia": "dom_notte",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-07",
       "fascia": "mattina",
       "operatore": "Roberta"
     },
     {
       "data": "2027-01-07",
       "fascia": "notte",
-      "operatore": "Ignazio"
+      "operatore": "Ignazio",
+      "inizio": "21:00"
     },
     {
       "data": "2027-01-07",
@@ -901,7 +916,8 @@
     {
       "data": "2027-01-08",
       "fascia": "notte",
-      "operatore": "Vincenzo"
+      "operatore": "Vincenzo",
+      "inizio": "21:00"
     },
     {
       "data": "2027-01-08",
@@ -937,12 +953,123 @@
       "data": "2027-01-11",
       "fascia": "dom_notte",
       "operatore": "Ignazio"
+    },
+    {
+      "data": "2027-01-11",
+      "fascia": "mattina",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-11",
+      "fascia": "notte",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-11",
+      "fascia": "pomeriggio",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2027-01-12",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-12",
+      "fascia": "notte",
+      "operatore": "Ambra",
+      "inizio": "21:00"
+    },
+    {
+      "data": "2027-01-12",
+      "fascia": "pomeriggio",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-13",
+      "fascia": "mattina",
+      "operatore": "Roberta"
+    },
+    {
+      "data": "2027-01-13",
+      "fascia": "notte",
+      "operatore": "Roberta",
+      "inizio": "21:00"
+    },
+    {
+      "data": "2027-01-13",
+      "fascia": "pomeriggio",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2027-01-14",
+      "fascia": "mattina",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-14",
+      "fascia": "notte",
+      "operatore": "Vincenzo",
+      "inizio": "21:00"
+    },
+    {
+      "data": "2027-01-14",
+      "fascia": "pomeriggio",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-15",
+      "fascia": "mattina",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-15",
+      "fascia": "notte",
+      "operatore": "Mariangela",
+      "inizio": "21:00"
+    },
+    {
+      "data": "2027-01-15",
+      "fascia": "pomeriggio",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-16",
+      "fascia": "we_notte",
+      "operatore": "Alessandro"
+    },
+    {
+      "data": "2027-01-16",
+      "fascia": "we_pom",
+      "operatore": "Ignazio"
+    },
+    {
+      "data": "2027-01-16",
+      "fascia": "weekend",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-17",
+      "fascia": "dom_mattina",
+      "operatore": "Vincenzo"
+    },
+    {
+      "data": "2027-01-17",
+      "fascia": "dom_pom",
+      "operatore": "Roberto"
+    },
+    {
+      "data": "2027-01-18",
+      "fascia": "dom_notte",
+      "operatore": "Ambra"
     }
   ],
   "festivi": [
     "2026-12-08",
     "2026-12-25",
     "2026-12-26",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-06"
   ]
 }
