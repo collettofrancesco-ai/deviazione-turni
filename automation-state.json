@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:15:52+01:00",
+  "updated_at": "2026-12-31T19:15:49+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1264,6 +1264,14 @@
       "campo": "POMERIGGIO",
       "status": "verificata",
       "inviato_il": "2026-12-31T12:15:50+01:00"
+    },
+    "2026-12-31|notte": {
+      "data": "2026-12-31",
+      "fascia": "notte",
+      "operatore": "Marilena",
+      "campo": "NOTTE",
+      "status": "verificata",
+      "inviato_il": "2026-12-31T19:15:45+01:00"
     }
   }
 }
