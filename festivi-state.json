@@ -74,7 +74,22 @@
       "data": "2026-12-31",
       "operatore": "Marilena",
       "alle": "2026-12-31T21:00:11+01:00"
+    },
+    "copertura|2027-01-01|mattina": {
+      "data": "2027-01-01",
+      "operatore": "Nestore",
+      "alle": "2027-01-01T00:16:04+01:00"
+    },
+    "copertura|2027-01-01|pomeriggio": {
+      "data": "2027-01-01",
+      "operatore": "Nestore",
+      "alle": "2027-01-01T00:16:04+01:00"
+    },
+    "copertura|2027-01-01|notte": {
+      "data": "2027-01-01",
+      "operatore": "Mariangela",
+      "alle": "2027-01-01T00:16:04+01:00"
     }
   },
-  "updated_at": "2026-12-31T21:00:11+01:00"
+  "updated_at": "2027-01-01T00:16:05+01:00"
 }
