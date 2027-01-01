@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:15:49+01:00",
+  "updated_at": "2027-01-01T05:15:33+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1272,6 +1272,14 @@
       "campo": "NOTTE",
       "status": "verificata",
       "inviato_il": "2026-12-31T19:15:45+01:00"
+    },
+    "2027-01-01|dom_mattina": {
+      "data": "2027-01-01",
+      "fascia": "dom_mattina",
+      "operatore": "Nestore",
+      "campo": "DOM_MATTINA",
+      "status": "verificata",
+      "inviato_il": "2027-01-01T05:15:31+01:00"
     }
   }
 }
