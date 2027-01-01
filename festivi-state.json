@@ -104,7 +104,22 @@
       "data": "2027-01-01",
       "operatore": "Francesco",
       "alle": "2027-01-02T00:00:09+01:00"
+    },
+    "copertura|2027-01-02|weekend": {
+      "data": "2027-01-02",
+      "operatore": "Ignazio",
+      "alle": "2027-01-02T00:00:17+01:00"
+    },
+    "copertura|2027-01-02|we_pom": {
+      "data": "2027-01-02",
+      "operatore": "Ignazio",
+      "alle": "2027-01-02T00:00:17+01:00"
+    },
+    "copertura|2027-01-02|we_notte": {
+      "data": "2027-01-02",
+      "operatore": "Marco",
+      "alle": "2027-01-02T00:00:17+01:00"
     }
   },
-  "updated_at": "2027-01-02T00:00:09+01:00"
+  "updated_at": "2027-01-02T00:00:18+01:00"
 }
