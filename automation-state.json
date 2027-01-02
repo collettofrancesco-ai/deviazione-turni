@@ -1304,6 +1304,14 @@
       "campo": "DOM_MATTINA",
       "status": "verificata",
       "inviato_il": "2027-01-02T05:15:38+01:00"
+    },
+    "2027-01-02|weekend": {
+      "data": "2027-01-02",
+      "fascia": "weekend",
+      "operatore": "Ignazio",
+      "campo": "WE_MATTINA",
+      "status": "mancata_finestra",
+      "messaggio": "Deviazione gia eseguita alle 08:00 come festivo; nessun nuovo comando."
     }
   }
 }

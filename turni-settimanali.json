@@ -812,28 +812,28 @@
     },
     {
       "data": "2027-01-02",
-      "fascia": "dom_mattina",
-      "operatore": "Ignazio"
-    },
-    {
-      "data": "2027-01-02",
       "fascia": "dom_notte",
       "operatore": "Francesco"
     },
     {
       "data": "2027-01-02",
-      "fascia": "dom_pom",
-      "operatore": "Marco"
+      "fascia": "we_notte",
+      "operatore": "Ambra"
+    },
+    {
+      "data": "2027-01-02",
+      "fascia": "we_pom",
+      "operatore": "Marilena"
+    },
+    {
+      "data": "2027-01-02",
+      "fascia": "weekend",
+      "operatore": "Ignazio"
     },
     {
       "data": "2027-01-03",
       "fascia": "dom_mattina",
       "operatore": "Alessandro"
-    },
-    {
-      "data": "2027-01-03",
-      "fascia": "dom_notte",
-      "operatore": "Marilena"
     },
     {
       "data": "2027-01-03",
@@ -1069,7 +1069,6 @@
     "2026-12-25",
     "2026-12-26",
     "2027-01-01",
-    "2027-01-02",
     "2027-01-06"
   ]
 }
