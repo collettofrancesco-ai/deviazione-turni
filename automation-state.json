@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:15:54+01:00",
+  "updated_at": "2027-01-02T05:15:40+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1296,6 +1296,14 @@
       "campo": "DOM_NOTTE",
       "status": "verificata",
       "inviato_il": "2027-01-01T21:15:52+01:00"
+    },
+    "2027-01-02|dom_mattina": {
+      "data": "2027-01-02",
+      "fascia": "dom_mattina",
+      "operatore": "Ignazio",
+      "campo": "DOM_MATTINA",
+      "status": "verificata",
+      "inviato_il": "2027-01-02T05:15:38+01:00"
     }
   }
 }
