@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:15:40+01:00",
+  "updated_at": "2027-01-02T13:13:52+01:00",
   "events": {
     "2026-11-09|mattina": {
       "data": "2026-11-09",
@@ -1312,6 +1312,14 @@
       "campo": "WE_MATTINA",
       "status": "mancata_finestra",
       "messaggio": "Deviazione gia eseguita alle 08:00 come festivo; nessun nuovo comando."
+    },
+    "2027-01-02|we_pom": {
+      "data": "2027-01-02",
+      "fascia": "we_pom",
+      "operatore": "Marilena",
+      "campo": "WE_POMERIGGIO",
+      "status": "verificata",
+      "inviato_il": "2027-01-02T13:13:50+01:00"
     }
   }
 }
